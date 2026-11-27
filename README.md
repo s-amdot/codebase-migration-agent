@@ -7,6 +7,8 @@ until the tests pass. If a file can't be fixed, it is rolled back to the origina
 Built as a learning project to understand agent loops, test-driven feedback, and how small
 local models compare on the same task.
 
+note: exact errors not analyzed currently
+
 ## How it works
 
 1. Copy the project to `migrated_output/` (the original is never modified).
@@ -102,9 +104,3 @@ python compare_models.py --models qwen2.5-coder:3b qwen2.5-coder:7b llama3.1:8b 
 
 The summary is saved to `comparison_runs/COMPARISON.md`. Use `--runs 2` or more, since LLM output varies.
 
-## Next steps
-
-- Save the error from every failed attempt so I can see exactly what each model got wrong.
-- Expand the sample project to 8 to 10 files for more reliable comparisons.
-- Add a second migration type (Flask to FastAPI).
-- Try a tool-calling version where the model chooses when to read files and run tests, and compare it to this fixed loop.
